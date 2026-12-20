@@ -1,0 +1,15 @@
+{
+    "dotnet.defaultSolution": "InventoryManagementSystem.sln",
+    "files.encoding": "utf8",
+    "files.exclude": {
+        "**/obj": true
+    },
+    "search.exclude": {
+        "**/bin": true,
+        "**/obj": true
+    },
+    "terminal.integrated.env.windows": {
+        "DOTNET_ROOT(x86)": "C:\\Program Files (x86)\\dotnet",
+        "DOTNET_ROOT_X86": "C:\\Program Files (x86)\\dotnet"
+    }
+}

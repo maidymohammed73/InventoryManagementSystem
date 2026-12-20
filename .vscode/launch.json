@@ -1,0 +1,39 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "تشغيل وتصحيح نظام إدارة المخزن (Debug x86)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/InventoryManagementSystem/bin/Debug/net10.0-windows/InventoryManagementSystem.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/InventoryManagementSystem/bin/Debug/net10.0-windows",
+            "stopAtEntry": false,
+            "console": "internalConsole",
+            "targetArchitecture": "x86",
+            "env": {
+                "DOTNET_ROOT": "C:\\Program Files (x86)\\dotnet",
+                "DOTNET_ROOT(x86)": "C:\\Program Files (x86)\\dotnet",
+                "DOTNET_ROOT_X86": "C:\\Program Files (x86)\\dotnet"
+            }
+        },
+        {
+            "name": "تشغيل نسخة Release (x86)",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-release",
+            "program": "${workspaceFolder}/InventoryManagementSystem/bin/Release/net10.0-windows/InventoryManagementSystem.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/InventoryManagementSystem/bin/Release/net10.0-windows",
+            "stopAtEntry": false,
+            "console": "internalConsole",
+            "targetArchitecture": "x86",
+            "env": {
+                "DOTNET_ROOT": "C:\\Program Files (x86)\\dotnet",
+                "DOTNET_ROOT(x86)": "C:\\Program Files (x86)\\dotnet",
+                "DOTNET_ROOT_X86": "C:\\Program Files (x86)\\dotnet"
+            }
+        }
+    ]
+}

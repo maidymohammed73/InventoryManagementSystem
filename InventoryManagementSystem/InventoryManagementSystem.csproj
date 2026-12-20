@@ -1,0 +1,29 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- استهداف 32-bit (x86) لتوافق مشغّل Microsoft.ACE.OLEDB المتوفر على الجهاز -->
+    <PlatformTarget>x86</PlatformTarget>
+    <Platforms>x86</Platforms>
+    <AssemblyName>InventoryManagementSystem</AssemblyName>
+    <RootNamespace>InventoryManagementSystem</RootNamespace>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- مكتبة الاتصال بقواعد بيانات Microsoft Access عبر OleDb -->
+    <PackageReference Include="System.Data.OleDb" Version="7.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- نسخ قاعدة بيانات Access تلقائياً إلى مجلد الإخراج عند البناء والتشغيل -->
+    <None Update="InventoryDB.accdb">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
