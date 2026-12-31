@@ -78,10 +78,8 @@
 ---
 
 ## 6. تشغيل نسخة `EXE` مباشرةً (دون VS Code)
-للتشغيل المباشر دون فتح VS Code أو بيئة التطوير، افتح الملف التالي:
-```text
-Release_App\InventoryManagementSystem.exe
-```
+للتشغيل المباشر دون فتح VS Code أو بيئة التطوير، حمّل نسخة التشغيل الجاهزة **`InventoryManagementSystem_v1.0_Win_x86.zip`** من صفحة [Releases (v1.0.0)](https://github.com/maidymohammed73/InventoryManagementSystem/releases/tag/v1.0.0)، ثم فك الضغط وشغّل **`Run_App.bat`** أو **`InventoryManagementSystem.exe`**.
+
 > **تنبيه مهم:** حافظ على وجود ملف **`InventoryDB.accdb`** ومجلدات/ملفات `.dll` و`.json` المرافقة داخل **نفس المجلد** مع `InventoryManagementSystem.exe` عند نقله.
 
 ---
@@ -92,8 +90,7 @@ InventoryManagementSystem/
 ├── .vscode/                             # إعدادات VS Code (launch.json, tasks.json, settings.json, extensions.json)
 ├── InventoryManagementSystem.sln        # ملف الحل
 ├── README.md                            # هذا الدليل (شرح الفتح والتشغيل في VS Code)
-├── README.txt                           # ملخص سريع للتسليم
-├── Docs/                                # التوثيق النهائي (DOCX & PDF) وسكربت الفيديو
+├── Docs/                                # التوثيق النهائي (DOCX & PDF)
 └── InventoryManagementSystem/
     ├── InventoryManagementSystem.csproj # إعدادات المشروع (net10.0-windows, WinForms, x86, OleDb)
     ├── InventoryDB.accdb                # قاعدة بيانات Access الأصلية (تُنسخ تلقائياً للإخراج)
